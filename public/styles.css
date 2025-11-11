@@ -1,0 +1,15 @@
+:root{--bg:#f7f9fc;--card:#fff;--accent:#2563eb;--muted:#6b7280}
+body{font-family:Inter,Arial,Helvetica,sans-serif;background:var(--bg);color:#111;margin:0;padding:24px}
+.container{max-width:900px;margin:0 auto}
+.card{background:var(--card);border-radius:8px;padding:18px;box-shadow:0 6px 18px rgba(15,23,42,0.06);margin-bottom:16px}
+h1{margin:0 0 12px}
+.controls{display:flex;gap:8px;align-items:center}
+input[type=text]{padding:8px;border:1px solid #e5e7eb;border-radius:6px}
+button{background:var(--accent);color:#fff;border:none;padding:8px 12px;border-radius:6px;cursor:pointer}
+button.secondary{background:#e5e7eb;color:#111}
+.q{padding:12px;border-radius:6px;border:1px solid #eef2ff;background:linear-gradient(180deg,#fff,#fbfdff);margin-bottom:10px}
+.progress{height:10px;background:#e6eefc;border-radius:6px;overflow:hidden}
+.progress > i{display:block;height:100%;background:var(--accent);width:0%}
+.meta{color:var(--muted);font-size:13px}
+.grid{display:grid;grid-template-columns:1fr 320px;gap:16px}
+@media(max-width:780px){.grid{grid-template-columns:1fr}}

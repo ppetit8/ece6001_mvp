@@ -1,0 +1,27 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>Instructor Dashboard</title>
+    <link rel="stylesheet" href="/styles.css">
+    <script defer src="/app_instructor.js"></script>
+</head>
+<body>
+    <div class="container">
+      <h1>Instructor Dashboard</h1>
+      <div style="display:flex;gap:8px;align-items:center;margin-bottom:12px">
+        <button id="refresh">Refresh</button>
+        <div class="meta">Analytics are computed from recorded events and submissions.</div>
+      </div>
+      <div class="grid">
+        <div>
+          <div id="cheating" class="card"></div>
+          <div id="students" class="card"></div>
+        </div>
+        <div>
+          <div id="questions" class="card"></div>
+        </div>
+      </div>
+    </div>
+</body>
+</html>

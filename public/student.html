@@ -1,0 +1,39 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>Exam - Student</title>
+  <link rel="stylesheet" href="/styles.css">
+  <script defer src="/app_student.js"></script>
+</head>
+<body>
+  <div class="container">
+    <h1>Online Exam</h1>
+    <div class="card">
+      <div class="controls">
+        <div>Student ID: <input id="studentId" placeholder="student1"/></div>
+        <button id="start">Start Exam</button>
+        <div class="meta">Time left: <span id="timer">--:--</span></div>
+      </div>
+      <div style="margin-top:12px" class="progress"><i id="progressBar"></i></div>
+    </div>
+
+    <div class="grid">
+      <div>
+        <form id="examForm" style="display:none" class="card">
+          <div id="questions"></div>
+          <div style="text-align:right"><button type="button" id="submit">Submit</button></div>
+        </form>
+      </div>
+      <div>
+        <div class="card">
+          <h3>Instructions</h3>
+          <p class="meta">Your session records visibility and focus events for integrity analysis. Try to avoid switching tabs.</p>
+          <div id="sessionStats" class="meta" style="margin-top:8px">Blurs: 0 • Time elapsed: 0s</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
+
